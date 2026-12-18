@@ -35,7 +35,7 @@ pytest = "9.2.0"
 pytest-cov = "7.1.0"
 pytest-randomly = "5.0.0"
 astpretty = "3.0.0"
-ruff = "0.17.7"
+ruff = "0.17.8"
 wemake-python-styleguide = "1.9.1"
 
 [tool.ruff.lint]
