@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Cover qualified base classes and require 100% coverage with branch checks (#20).
+
 ## [0.0.3] - 2024-07-22
 
 ### Changed

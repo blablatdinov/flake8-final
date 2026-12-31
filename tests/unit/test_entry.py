@@ -25,10 +25,11 @@ def plugin_run():
     return _plugin_run
 
 
-def test_wrong(plugin_run):
-    """Test wrong case."""
+@pytest.mark.parametrize('base_class', ['object', 'module.Base'])
+def test_wrong(plugin_run, base_class):
+    """Report non-final classes with simple or qualified bases."""
     got = plugin_run('\n'.join([
-        'class Animal(object):',
+        'class Animal({0}):'.format(base_class),
         '',
         '    def move(self, to_x: int, to_y: int):',
         '        # Some logic for change coordinates',
